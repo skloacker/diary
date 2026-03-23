@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guraband Style Home</title>
+  <meta name="description" content="Guraband 스타일 개인 홈페이지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800;900&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="site-logo" href="#/" aria-label="홈으로 이동">
+        <span>GURA</span>
+        <span>BAND</span>
+      </a>
+
+      <div class="header-stack">
+        <form class="search-form" id="search-form">
+          <label class="sr-only" for="search-input">검색</label>
+          <input id="search-input" name="q" type="text" autocomplete="off">
+          <button type="submit">검색</button>
+          <button type="button" id="admin-trigger" class="admin-trigger" aria-label="관리자"></button>
+        </form>
+
+        <nav class="main-nav" aria-label="주요 메뉴">
+          <a data-nav="about" href="#/about">About</a>
+          <a data-nav="story" href="#/story">Story</a>
+          <a data-nav="travel" href="#/travel">Travel</a>
+          <a data-nav="gallery" href="#/gallery">Gallery</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app"></main>
+
+    <footer class="site-footer" id="footer-counter"></footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
